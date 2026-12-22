@@ -79,6 +79,20 @@
     ],
     "projects": [
         {
+            "title": "Task-it",
+            "description": "I developed Task-it, a full-stack task management application with AI Quick Add, which uses the Gemini API to turn a plain sentence into a task with a title, status and priority. It also includes user authentication and task management backed by a REST API.",
+            "techs": [
+                "React.js",
+                "Node.js",
+                "Express.js",
+                "MongoDB",
+                "JWT",
+                "Gemini API"
+            ],
+            "status": "Upcoming",
+            "image": "TaskIt.png"
+        },
+        {
             "title": "Quotation Generator",
             "description": "I developed a Quotation Generator application to simplify the daily quotation creation process for a friend who needed to generate multiple quotations efficiently.",
             "techs": [

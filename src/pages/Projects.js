@@ -6,6 +6,7 @@ import GaneshServices from '../assets/GaneshService.png';
 import RaybanUI from '../assets/RayBan BG.png';
 import WeatherApp from '../assets/Wheater App.png';
 import Quotation from '../assets/Quotation.png';
+import TaskIt from '../assets/TaskIt.png';
 import '../index.css';
 import data from '../Data.json';
 
@@ -14,6 +15,7 @@ const imageMap = {
   "RayBan BG.png": RaybanUI,
   "Wheater App.png": WeatherApp,
   "Quotation.png": Quotation,
+  "TaskIt.png": TaskIt
 };
 
 const techIconMap = {
